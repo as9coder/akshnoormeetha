@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.resetapp'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.resetapp'
+        minSdk 23
+        // Do NOT raise this above 33. From targetSdk 34, wipeData() throws
+        // IllegalStateException on the main user, and its replacement
+        // wipeDevice() only works for a device owner, not a plain device admin.
+        targetSdk 33
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        // Play Store rule only; this app is sideloaded and needs targetSdk 33.
+        disable 'ExpiredTargetSdkVersion', 'OldTargetApi'
+    }
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Reset</string>
+    <string name="admin_description">Lets Phone Reset erase this phone when you ask it to.</string>
+    <string name="admin_explanation">Phone Reset needs this permission to factory reset the phone. Nothing is erased until you type ERASE and confirm in the app.</string>
+
+    <string name="fix_title">Try this first (keeps your data)</string>
+    <string name="fix_body">Sometimes only the main Settings screen is broken. Open its app info, tap Force stop, then Storage, then Clear storage, and try Settings again.</string>
+    <string name="fix_app_info">Open Settings app info</string>
+    <string name="fix_reset_screen">Open Android\'s backup or privacy screen</string>
+
+    <string name="erase_title">Factory reset this phone</string>
+    <string name="erase_body">This permanently deletes everything on the phone: photos, messages, apps and accounts. Back up what you need first.\n\nAfter the reset, Android will probably ask for the Google account that was on this phone. Make sure you know its email and password.</string>
+
+    <string name="step_permission">Step 1: allow the reset</string>
+    <string name="permission_on">Reset permission is on.</string>
+    <string name="permission_off">Reset permission is off.</string>
+    <string name="permission_enable">Turn on reset permission</string>
+    <string name="permission_disable">Turn off reset permission</string>
+    <string name="permission_failed">The permission was not turned on. If the screen crashed or never opened, use one of the other ways at the bottom.</string>
+
+    <string name="step_erase">Step 2: erase</string>
+    <string name="erase_sd">Also erase the SD card</string>
+    <string name="erase_hint">Type ERASE to unlock the button</string>
+    <string name="erase_word" translatable="false">ERASE</string>
+    <string name="erase_button">Erase this phone</string>
+
+    <string name="confirm_title">Erase everything?</string>
+    <string name="confirm_body">The phone will restart and delete all data. This cannot be undone.</string>
+    <string name="confirm_body_sd">The phone will restart and delete all data, including the SD card. This cannot be undone.</string>
+    <string name="confirm_secondary">You are not in the phone\'s main user profile, so this may erase only the current profile. Switch to the main user to reset the whole phone.</string>
+    <string name="confirm_yes">Erase now</string>
+    <string name="confirm_no">Cancel</string>
+    <string name="erasing">Starting the reset. The phone should restart soon.</string>
+    <string name="erase_failed_title">The reset did not start</string>
+    <string name="erase_failed_body">%1$s\n\nUse one of the other ways at the bottom of the app.</string>
+    <string name="erase_failed_no_restart">Android accepted the request, but the phone did not restart.</string>
+
+    <string name="other_title">Other ways to reset</string>
+    <string name="other_body">Recovery mode (works even if Android is badly broken)\n1. Turn the phone off.\n2. Hold Power and Volume Up until a menu or logo appears. The buttons vary by brand.\n3. Use the volume keys to choose \"Wipe data/factory reset\" and press Power.\n4. Confirm, then choose \"Reboot system now\".\n\nFrom another device\nSign in at google.com/android/find with this phone\'s Google account, choose the phone, then choose the factory reset option. The phone must be online.</string>
+
+    <string name="screen_unavailable">This phone could not open that screen.</string>
+</resources>
